@@ -1,0 +1,11 @@
+cat package.json
+
+cat package.json
+
+npm install vite --save-dev
+
+npm run dev
+
+npx vite
+
+npx vite
